@@ -30,7 +30,7 @@ On each machine, click the 3 dots on the right side and then click "Disable key 
 ## Set up AgOpenGPS
 
 Set up and turn on the Ntrip Caster page in RTKBase if you haven't already.  
-In the "Enter Broadcaster URL or IP" field, put "rtkbase.local"(or whatever you might have changed the rtkbase sever name to).  
+In the "Enter Broadcaster URL or IP" field, put "rtkbase.local"(or whatever you might have changed the rtkbase server name to).  
 In the Ntrip client page, fill out the username, passowrd, and mount point, to match what you set in RTKBase.  
 
 ## And that should be it!
